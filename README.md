@@ -110,6 +110,19 @@ The **global ERP market** is estimated at **$60–70B annually** (2024), with mu
 
 ---
 
+## ❤️ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with your network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance
+
+Your support keeps this resource updated and growing. Thank you! 🙏
+
+---
+
 <div align="center">
   <strong>Made for CFOs, group controllers, ERP architects, accountants, and open-source builders.</strong><br>
   Let's make multi-entity ERP and accounting infrastructure more transparent, extensible, and open. 🚀
