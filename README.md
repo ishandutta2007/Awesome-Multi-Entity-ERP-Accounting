@@ -45,9 +45,9 @@ The **global ERP market** is estimated at **$60–70B annually** (2024), with mu
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the project's stargazers page. Stars fetched Dec 2026.*
+*Sorted by GitHub_Stars (descending). Each badge links to the project's stargazers page. GitHub_Stars fetched Dec 2026.*
 
-| Stars | Project | Description | License | Multi-Entity Highlights |
+| GitHub_Stars | Project | Description | License | Multi-Entity Highlights |
 |-------|---------|-------------|---------|------------------------|
 | <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Stars" /></a> **56.6k** | **[Odoo Community Edition](https://github.com/odoo/odoo)** | Modular ERP suite enabling multiple legal entities in one database, entity-specific fiscal localizations, inter-company rules. | LGPL-3.0 | Multi-company, multi-currency, inter-company transfers, consolidated reporting, 50+ localizations via OCA |
 | <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="Stars" /></a> **42.3k** | **[ERPNext](https://github.com/frappe/erpnext)** | Full-featured ERP with hierarchical multi-company trees, automated inter-company invoices, multi-currency ledgers, consolidated financials. | GPL-3.0 | Company tree, inter-company sales/purchase, multi-currency, consolidated FS, India/GCC compliance built-in |
@@ -68,7 +68,7 @@ The **global ERP market** is estimated at **$60–70B annually** (2024), with mu
 
 ### 🌟 Additional Strong Open-Source Options
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | <a href="https://github.com/grocy/grocy/stargazers"><img src="https://img.shields.io/github/stars/grocy/grocy?style=social&color=white" alt="Stars" /></a> **9.8k** | **[Grocy](https://github.com/grocy/grocy)** | ERP beyond your fridge — self-hosted groceries & household management with stock, recipes, chores, budgets. Multi-currency, REST API, PWA. |
 | <a href="https://github.com/ever-co/gauzy/stargazers"><img src="https://img.shields.io/github/stars/ever-co/gauzy?style=social&color=white" alt="Stars" /></a> **9.0k** | **[Gauzy](https://github.com/ever-co/gauzy)** | Modern TypeScript/Node.js ERP platform (NestJS + Angular) with HR, CRM, projects, finance, multi-tenant architecture. |
@@ -89,7 +89,7 @@ The **global ERP market** is estimated at **$60–70B annually** (2024), with mu
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing/tier data (for SaaS), stars (for OSS).
+3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing/tier data (for SaaS), GitHub_Stars (for OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
